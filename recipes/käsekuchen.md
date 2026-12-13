@@ -5,7 +5,7 @@
  - 1 egg
  - 80 g sugar
  - 100 g butter
- - 8 g baking soda
+ - 8 g baking powder (not soda)
 
 1. Mix and knead
 2. Fill 26 cm / 10 in round baking form, also up the rim
